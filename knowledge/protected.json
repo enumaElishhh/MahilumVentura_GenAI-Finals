@@ -1,0 +1,12 @@
+{
+ "whale shark": {"aliases": ["butanding"], "law": "FAO 193 (1998)", "source": "https://www.bfar.da.gov.ph/laws-regulations-issuances/administrative-orders/"},
+ "manta ray": {"aliases": ["manta", "sanga"], "law": "FAO 193 (1998)", "source": "https://www.bfar.da.gov.ph/laws-regulations-issuances/administrative-orders/"},
+ "dolphin or whale": {"aliases": ["dolphin", "whale", "lumba"], "law": "FAO 185 and 185-1", "source": "https://www.bfar.da.gov.ph/laws-regulations-issuances/administrative-orders/"},
+ "giant clam": {"aliases": ["taklobo"], "law": "FAO 208 (2001)", "source": "https://www.bfar.da.gov.ph/wp-content/uploads/2021/04/FAO-No.-208-s.-2001.pdf"},
+ "sea turtle": {"aliases": ["pawikan", "turtle"], "law": "Republic Act 9147", "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9147_2001.html"},
+ "dugong": {"aliases": ["duyong"], "law": "Republic Act 9147", "source": "https://lawphil.net/statutes/repacts/ra2001/ra_9147_2001.html"},
+ "sawfish": {"aliases": ["sawfishes"], "law": "FAO 208 (2001)", "source": "https://dtiwebfiles.s3.ap-southeast-1.amazonaws.com/EMB+Microsite//Advisories/2026+List+of+Prohibited+and+Regulated+Products+for+Export/2.+List+of+Prohibited+and+Regulated+Products+under+EO+1016+as+of+2024_20260209.pdf"},
+ "humphead wrasse": {"aliases": ["napoleon wrasse", "mameng"], "law": "Export prohibited list (CITES species); RA 10654", "source": "https://dtiwebfiles.s3.ap-southeast-1.amazonaws.com/EMB+Microsite//Advisories/2026+List+of+Prohibited+and+Regulated+Products+for+Export/2.+List+of+Prohibited+and+Regulated+Products+under+EO+1016+as+of+2024_20260209.pdf"},
+ "hard or soft coral": {"aliases": ["coral"], "law": "FAO 202 (2000), coral exploitation ban", "source": "https://www.bfar.da.gov.ph/laws-regulations-issuances/administrative-orders/"},
+ "seahorse": {"aliases": ["sea horse", "kabayong dagat"], "law": "CITES-listed species; RA 10654", "source": "https://dtiwebfiles.s3.ap-southeast-1.amazonaws.com/ECB/LIST.PROHIBITED+AND+REGULATED+PRODUCTS.250811.001.CDD.pdf"}
+}
