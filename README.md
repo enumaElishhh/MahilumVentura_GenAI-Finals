@@ -43,8 +43,6 @@ sustainably using oceans, seas, and marine resources.
 ## Project Structure
 
 ```text
-ds314-chatbot-starter/
-│
 ├── agent/
 │   ├── controller.py
 │   ├── memory.py
