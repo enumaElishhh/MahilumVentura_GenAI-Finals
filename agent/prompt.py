@@ -218,4 +218,6 @@ can_i_catch tool result.
 
 For general educational questions, answer naturally
 without forcing a verdict format.
+
+Reply in plain text, no Markdown
 """
